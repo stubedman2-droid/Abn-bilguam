@@ -1,1 +1,35 @@
 
+:root{color-scheme:dark;--red:#ed1028;--line:#442126}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% 0%,#3a080e,#100809 38%,#080808 78%);color:white;font-family:system-ui,Tahoma,sans-serif}
+header{padding:20px 5vw;background:#090909dd;border-bottom:1px solid #3b171c}
+nav{max-width:1150px;margin:auto;display:flex;justify-content:space-between;align-items:center}
+.brand{font-size:22px}.brand span,.red{color:#ff4056}
+nav small{color:#bcaeb0}
+main{max-width:1150px;margin:28px auto;padding:0 18px 55px}
+.hero{margin:25px 0}.hero h1{font-size:clamp(28px,5vw,44px);margin:8px 0}
+.hero p{color:#c0b3b5}
+.layout{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.panel{background:linear-gradient(145deg,#1b1012,#100c0d);border:1px solid var(--line);border-radius:22px;padding:22px}
+.panel h2{margin:0 0 18px;font-size:18px}
+.upload{display:block;text-align:center;padding:30px;border:1.5px dashed #9e2535;border-radius:18px;cursor:pointer}
+.upload b{font-size:36px}.upload strong,.upload small{display:block;margin:8px}
+.upload small,#meta{color:#a99b9b;font-size:12px}
+input[type=file]{display:none}
+video{display:none;width:100%;max-height:350px;margin-top:14px;background:#000;border-radius:12px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.fields label{font-size:13px;color:#d8cacc}
+.fields label select,.fields label input:not([type=checkbox]){display:block;width:100%;margin-top:7px;padding:12px;background:#100c0d;color:white;border:1px solid #4b252b;border-radius:10px;font:inherit}
+.full{grid-column:1/-1}.check{display:flex;align-items:center;gap:8px}
+.check input{accent-color:var(--red)}
+.actions{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+button{border:0;border-radius:12px;background:linear-gradient(135deg,#ff263d,#b90019);color:white;padding:13px 17px;font:inherit;font-weight:bold;cursor:pointer}
+button:disabled{opacity:.45}
+.secondary{background:#281216;border:1px solid #63303a}
+.status,.note{margin-top:14px;padding:12px;border-radius:10px;background:#2a1015;border:1px solid #392126;color:#cdbfc1;font-size:12px;line-height:1.8}
+.progress{height:8px;background:#382126;border-radius:20px;margin-top:10px;overflow:hidden}
+.progress div{height:100%;width:0;background:#ff4056}
+#download{margin-top:15px}#download a{color:#ff6475;font-weight:bold}
+footer{text-align:center;color:#817477;margin-top:24px;font-size:12px}
+@media(max-width:800px){.layout{grid-template-columns:1fr}}
+@media(max-width:430px){.fields{grid-template-columns:1fr}.full{grid-column:auto}}
